@@ -29,6 +29,7 @@ if __name__ == "__main__":
     โดยไม่ต้อง train model ใหม่ทั้งหมด
     """ * 20  # คูณ 20 เพื่อให้มีข้อมูลพอทดสอบ
     
+    
     chunks = split_text(sample_text)
     print(f"จำนวน chunks ทั้งหมด: {len(chunks)}")
     print(f"\nChunk แรก:\n{chunks[0]}")
